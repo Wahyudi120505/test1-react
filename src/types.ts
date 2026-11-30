@@ -28,6 +28,7 @@ export interface ProductResponse {
   nama: string;
   harga: number;
   stok: number;
+  kategori: string;
   keterangan: string;
   status: string;
   image?: string;

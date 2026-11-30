@@ -94,7 +94,7 @@ const ProductForm = ({ initialData, initialImageUrl, submitLabel, requireImage =
             min={0}
             required
             value={harga}
-            onChange={(e) => setHarga(e.target.value)}
+            onChange={(e) => setHarga(e.target.value.at(0) === "0" ? e.target.value.slice(0, 1) : e.target.value)}
             placeholder="0"
             className={inputClass}
           />
@@ -107,7 +107,7 @@ const ProductForm = ({ initialData, initialImageUrl, submitLabel, requireImage =
             min={0}
             required
             value={stok}
-            onChange={(e) => setStok(e.target.value)}
+            onChange={(e) => setStok(e.target.value.at(0) === "0" ? e.target.value.slice(1) : e.target.value)}
             placeholder="0"
             className={inputClass}
           />

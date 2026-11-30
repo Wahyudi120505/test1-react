@@ -19,6 +19,7 @@ const EditProductModal = ({ product, onClose, onSubmit }: EditProductModalProps)
             harga: product.harga,
             stok: product.stok,
             keterangan: product.keterangan,
+            kategori: product.kategori,
           }}
           initialImageUrl={product.image ? `data:image/png;base64,${product.image}` : undefined}
           submitLabel="Simpan Perubahan"
